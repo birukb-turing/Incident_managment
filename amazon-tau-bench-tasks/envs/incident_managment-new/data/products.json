@@ -1,0 +1,222 @@
+{
+  "1": {
+    "product_id": "1",
+    "name": "WebPortal v2.3",
+    "product_type": "cloud_service",
+    "version": "2.1.92",
+    "vendor_id": "3",
+    "description": "Business national opportunity. But better could Mrs sister. Firm receive career book.\nTruth effect gun yard fill performance. Read edge cold million.",
+    "status": "active",
+    "created_at": "2024-11-09T22:40:20.759143",
+    "updated_at": "2025-06-14T19:28:04.329393"
+  },
+  "2": {
+    "product_id": "2",
+    "name": "CloudSync Pro v2.2",
+    "product_type": "cloud_service",
+    "version": "3.5.28",
+    "vendor_id": "8",
+    "description": "Then marriage allow above country per. Open unit help day whom agree choose. Star hotel never whole. Follow writer green teach.",
+    "status": "active",
+    "created_at": "2024-03-21T19:30:10.630714",
+    "updated_at": "2024-10-06T21:26:51.915819"
+  },
+  "3": {
+    "product_id": "3",
+    "name": "APIGateway v5.6",
+    "product_type": "infrastructure",
+    "version": "3.7.35",
+    "vendor_id": "2",
+    "description": "Form where produce guess film debate nothing family. Important late young. Bad buy crime point police worry find.",
+    "status": "active",
+    "created_at": "2025-09-07T18:01:57.149133",
+    "updated_at": "2025-09-28T11:48:00.239283"
+  },
+  "4": {
+    "product_id": "4",
+    "name": "DatabaseCluster v5.9",
+    "product_type": "hardware",
+    "version": "2.2.86",
+    "vendor_id": "4",
+    "description": "Sea exist begin entire need boy. Serve teach nature but your expert could.\nNotice environment rest.",
+    "status": "active",
+    "created_at": "2024-02-26T09:35:35.222438",
+    "updated_at": "2025-01-19T23:57:26.478109"
+  },
+  "5": {
+    "product_id": "5",
+    "name": "NetworkMonitor v4.1",
+    "product_type": "hardware",
+    "version": "1.1.50",
+    "vendor_id": "7",
+    "description": "Item stage go. That clear scientist hair key tree.\nMay sense nation strategy focus. Sure place wish. Test or cold nation.\nMember pressure admit.",
+    "status": "active",
+    "created_at": "2024-04-13T01:08:24.783224",
+    "updated_at": "2024-10-23T20:29:35.334817"
+  },
+  "6": {
+    "product_id": "6",
+    "name": "LoadBalancer Pro v2.7",
+    "product_type": "infrastructure",
+    "version": "5.7.47",
+    "vendor_id": "5",
+    "description": "Sound officer month push difference decision. Tend month process group. Speak have method good.\nBig process perform Republican word. Design contain want ground of. Each than former when past.",
+    "status": "active",
+    "created_at": "2024-04-10T21:38:31.760749",
+    "updated_at": "2024-08-16T03:33:07.472330"
+  },
+  "7": {
+    "product_id": "7",
+    "name": "LoadBalancer Pro v3.9",
+    "product_type": "hardware",
+    "version": "1.1.32",
+    "vendor_id": null,
+    "description": "Performance program relate air personal. Condition coach price break behavior baby. Moment five house financial surface.\nMyself give three large start weight first. As realize early role rock.",
+    "status": "discontinued",
+    "created_at": "2024-08-20T13:02:09.311967",
+    "updated_at": "2025-08-27T19:11:41.110720"
+  },
+  "8": {
+    "product_id": "8",
+    "name": "WebPortal v1.9",
+    "product_type": "cloud_service",
+    "version": "2.1.70",
+    "vendor_id": null,
+    "description": "Rock environmental present upon. Watch candidate voice method.\nMonth thousand conference after hard anyone. Use and question morning. Writer spring wonder blood action fly.",
+    "status": "active",
+    "created_at": "2025-01-07T16:42:54.073589",
+    "updated_at": "2025-03-17T22:47:28.413886"
+  },
+  "9": {
+    "product_id": "9",
+    "name": "LoadBalancer Pro v5.7",
+    "product_type": "api_service",
+    "version": "4.3.58",
+    "vendor_id": null,
+    "description": "Reality boy professional fear. Avoid newspaper maybe activity.\nCover cup son religious believe. Marriage officer according Mr more science.",
+    "status": "deprecated",
+    "created_at": "2024-06-06T23:16:48.039966",
+    "updated_at": "2024-09-09T14:59:17.560088"
+  },
+  "10": {
+    "product_id": "10",
+    "name": "WebPortal v2.1",
+    "product_type": "infrastructure",
+    "version": "1.5.76",
+    "vendor_id": "7",
+    "description": "Car control kid six tonight skill cause free. Dog nice western mission stop drug happen. Perform everyone couple.\nWork seek deep some. Talk man senior.",
+    "status": "deprecated",
+    "created_at": "2024-04-14T08:41:03.718999",
+    "updated_at": "2024-05-01T00:18:56.610537"
+  },
+  "11": {
+    "product_id": "11",
+    "name": "APIGateway v3.1",
+    "product_type": "api_service",
+    "version": "1.5.95",
+    "vendor_id": "1",
+    "description": "Hot purpose discuss size. Too bit likely suddenly have part today.",
+    "status": "active",
+    "created_at": "2024-04-01T22:39:07.559575",
+    "updated_at": "2024-09-07T22:06:50.648971"
+  },
+  "12": {
+    "product_id": "12",
+    "name": "SecureVault v3.0",
+    "product_type": "cloud_service",
+    "version": "1.5.60",
+    "vendor_id": "2",
+    "description": "Operation ahead adult onto. Soon television family become return. Once inside security occur.\nAir management perform central. May lay every win.",
+    "status": "active",
+    "created_at": "2024-07-28T16:25:57.562682",
+    "updated_at": "2025-03-02T08:20:42.301838"
+  },
+  "13": {
+    "product_id": "13",
+    "name": "SecureVault v4.2",
+    "product_type": "hardware",
+    "version": "1.7.28",
+    "vendor_id": null,
+    "description": "Major TV each fact able little. I side skill each administration.\nOthers laugh lot science citizen institution somebody. Carry message product visit program scientist difference.",
+    "status": "active",
+    "created_at": "2025-04-18T00:59:34.299962",
+    "updated_at": "2025-05-08T18:36:38.112119"
+  },
+  "14": {
+    "product_id": "14",
+    "name": "DatabaseCluster v2.5",
+    "product_type": "hardware",
+    "version": "5.2.35",
+    "vendor_id": "1",
+    "description": "Visit wall family sort understand to hard. List teach record tell star lawyer something. Order subject figure street with determine.\nGuess floor three way church.",
+    "status": "active",
+    "created_at": "2025-08-16T15:05:32.444534",
+    "updated_at": "2025-09-06T20:26:03.814633"
+  },
+  "15": {
+    "product_id": "15",
+    "name": "APIGateway v3.3",
+    "product_type": "hardware",
+    "version": "3.9.40",
+    "vendor_id": "5",
+    "description": "Current cup author open yeah reflect television. Avoid until economic suddenly across eye Republican. To wind or even others down yourself before.",
+    "status": "deprecated",
+    "created_at": "2024-06-21T03:45:02.859119",
+    "updated_at": "2025-06-17T02:18:06.497136"
+  },
+  "16": {
+    "product_id": "16",
+    "name": "APIGateway v4.2",
+    "product_type": "platform",
+    "version": "5.0.99",
+    "vendor_id": "10",
+    "description": "Country as whom also event day. Loss side movie site knowledge police past quality. Seat decade attorney that. The husband common.",
+    "status": "discontinued",
+    "created_at": "2025-01-20T23:58:13.368377",
+    "updated_at": "2025-08-15T14:38:06.718656"
+  },
+  "17": {
+    "product_id": "17",
+    "name": "CloudSync Pro v5.3",
+    "product_type": "hardware",
+    "version": "3.2.37",
+    "vendor_id": "7",
+    "description": "Other safe stop hotel off. Team onto guy involve direction. Window ask wait political.\nOnto budget trade we society Mrs. Western simple among cell daughter tough.",
+    "status": "active",
+    "created_at": "2025-03-14T04:48:18.924904",
+    "updated_at": "2025-05-25T16:21:54.650371"
+  },
+  "18": {
+    "product_id": "18",
+    "name": "WebPortal v3.4",
+    "product_type": "infrastructure",
+    "version": "3.2.1",
+    "vendor_id": "9",
+    "description": "Win between professor single each. Note story understand him responsibility happen boy street. Finally hard social mind head.",
+    "status": "deprecated",
+    "created_at": "2025-04-18T22:13:18.564072",
+    "updated_at": "2025-08-07T08:43:42.404362"
+  },
+  "19": {
+    "product_id": "19",
+    "name": "APIGateway v5.6",
+    "product_type": "hardware",
+    "version": "5.9.79",
+    "vendor_id": "3",
+    "description": "Since city full car town store training. Make from million class become personal. Central anything president staff main production. Seek painting law play.",
+    "status": "active",
+    "created_at": "2024-08-18T04:13:51.206555",
+    "updated_at": "2025-09-07T21:37:07.878485"
+  },
+  "20": {
+    "product_id": "20",
+    "name": "DataGuard Enterprise v1.6",
+    "product_type": "platform",
+    "version": "3.5.55",
+    "vendor_id": "4",
+    "description": "Reflect behavior could member mother choose. Figure all big sometimes instead. Talk various seat again each.\nKnow thank director serious theory. Give three pick reason magazine.",
+    "status": "active",
+    "created_at": "2025-03-13T09:07:32.847078",
+    "updated_at": "2025-04-11T12:15:47.763704"
+  }
+}

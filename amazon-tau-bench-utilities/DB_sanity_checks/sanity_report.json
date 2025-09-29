@@ -1,0 +1,2989 @@
+{
+  "timestamp": "2025-09-28T23:04:36.220714",
+  "tables": {
+    "vendors": {
+      "row_count": 10,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "vendor_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "work_orders": {
+      "row_count": 30,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "work_order_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "incident_reports": {
+      "row_count": 0,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "File not empty",
+          "result": false
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "post_incident_reviews": {
+      "row_count": 0,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "File not empty",
+          "result": false
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "escalations": {
+      "row_count": 0,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "File not empty",
+          "result": false
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "problem_tickets": {
+      "row_count": 15,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "problem_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "users": {
+      "row_count": 50,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "user_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "performance_metrics": {
+      "row_count": 0,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "File not empty",
+          "result": false
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "incidents": {
+      "row_count": 25,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "incident_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "incident_updates": {
+      "row_count": 35,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "update_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "subscriptions": {
+      "row_count": 30,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "subscription_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "workarounds": {
+      "row_count": 0,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "File not empty",
+          "result": false
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "clients": {
+      "row_count": 15,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "client_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "products": {
+      "row_count": 20,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "product_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "infrastructure_components": {
+      "row_count": 40,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "component_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "rollback_requests": {
+      "row_count": 0,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "File not empty",
+          "result": false
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "communications": {
+      "row_count": 35,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "communication_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "root_cause_analyses": {
+      "row_count": 0,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "File not empty",
+          "result": false
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "change_requests": {
+      "row_count": 20,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "change_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "knowledge_base_articles": {
+      "row_count": 0,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "File not empty",
+          "result": false
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "slas": {
+      "row_count": 59,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "sla_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    }
+  },
+  "enum_tables": {
+    "vendors": [
+      {
+        "check": "vendor_type in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "work_orders": [
+      {
+        "check": "work_type in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "priority in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "incident_reports": [],
+    "post_incident_reviews": [],
+    "escalations": [],
+    "problem_tickets": [
+      {
+        "check": "problem_type in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "priority in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "users": [
+      {
+        "check": "role in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "performance_metrics": [],
+    "incidents": [
+      {
+        "check": "category in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "severity in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "impact in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "incident_updates": [
+      {
+        "check": "update_type in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "subscriptions": [
+      {
+        "check": "subscription_type in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "service_level_tier in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "workarounds": [],
+    "clients": [
+      {
+        "check": "client_type in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "products": [
+      {
+        "check": "product_type in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "infrastructure_components": [
+      {
+        "check": "component_type in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "environment in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "operational_status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "rollback_requests": [],
+    "communications": [
+      {
+        "check": "recipient_type in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "communication_type in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "delivery_method in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "delivery_status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "root_cause_analyses": [],
+    "change_requests": [
+      {
+        "check": "change_type in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "risk_level in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "knowledge_base_articles": [],
+    "slas": [
+      {
+        "check": "severity_level in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ]
+  },
+  "relationships": [
+    {
+      "relationship": "clients.client_id \u2192 users.client_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "clients",
+        "column": "client_id"
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 users.client_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "client_id"
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 users.client_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "client_id",
+        "null_count": 41,
+        "non_null_count": 9
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 users.client_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "client_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 users.client_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "client_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 users.client_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.29,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "6": 2,
+          "3": 2,
+          "15": 1,
+          "4": 1,
+          "10": 1
+        }
+      }
+    },
+    {
+      "relationship": "vendors.vendor_id \u2192 users.vendor_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "vendors",
+        "column": "vendor_id"
+      }
+    },
+    {
+      "relationship": "vendors.vendor_id \u2192 users.vendor_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "vendor_id"
+      }
+    },
+    {
+      "relationship": "vendors.vendor_id \u2192 users.vendor_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "vendor_id",
+        "null_count": 41,
+        "non_null_count": 9
+      }
+    },
+    {
+      "relationship": "vendors.vendor_id \u2192 users.vendor_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "vendor_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "vendors.vendor_id \u2192 users.vendor_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "vendor_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "vendors.vendor_id \u2192 users.vendor_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.5,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "1": 3,
+          "4": 2,
+          "5": 1,
+          "7": 1,
+          "9": 1
+        }
+      }
+    },
+    {
+      "relationship": "vendors.vendor_id \u2192 products.vendor_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "vendors",
+        "column": "vendor_id"
+      }
+    },
+    {
+      "relationship": "vendors.vendor_id \u2192 products.vendor_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "products",
+        "column": "vendor_id"
+      }
+    },
+    {
+      "relationship": "vendors.vendor_id \u2192 products.vendor_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "vendor_id",
+        "null_count": 4,
+        "non_null_count": 16
+      }
+    },
+    {
+      "relationship": "vendors.vendor_id \u2192 products.vendor_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "vendor_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "vendors.vendor_id \u2192 products.vendor_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "vendor_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "vendors.vendor_id \u2192 products.vendor_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.78,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "7": 3,
+          "3": 2,
+          "2": 2,
+          "4": 2,
+          "5": 2
+        }
+      }
+    },
+    {
+      "relationship": "products.product_id \u2192 infrastructure_components.product_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "products",
+        "column": "product_id"
+      }
+    },
+    {
+      "relationship": "products.product_id \u2192 infrastructure_components.product_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "infrastructure_components",
+        "column": "product_id"
+      }
+    },
+    {
+      "relationship": "products.product_id \u2192 infrastructure_components.product_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "product_id",
+        "null_count": 0,
+        "non_null_count": 40
+      }
+    },
+    {
+      "relationship": "products.product_id \u2192 infrastructure_components.product_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "product_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.product_id \u2192 infrastructure_components.product_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "product_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.product_id \u2192 infrastructure_components.product_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 2.22,
+        "min": 1,
+        "max": 5,
+        "top5_parents_by_children": {
+          "14": 5,
+          "15": 4,
+          "20": 4,
+          "6": 3,
+          "3": 3
+        }
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 subscriptions.client_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "clients",
+        "column": "client_id"
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 subscriptions.client_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "subscriptions",
+        "column": "client_id"
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 subscriptions.client_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "client_id",
+        "null_count": 0,
+        "non_null_count": 30
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 subscriptions.client_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "client_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 subscriptions.client_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "client_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 subscriptions.client_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 2.73,
+        "min": 1,
+        "max": 4,
+        "top5_parents_by_children": {
+          "15": 4,
+          "6": 4,
+          "14": 4,
+          "1": 4,
+          "3": 3
+        }
+      }
+    },
+    {
+      "relationship": "products.product_id \u2192 subscriptions.product_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "products",
+        "column": "product_id"
+      }
+    },
+    {
+      "relationship": "products.product_id \u2192 subscriptions.product_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "subscriptions",
+        "column": "product_id"
+      }
+    },
+    {
+      "relationship": "products.product_id \u2192 subscriptions.product_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "product_id",
+        "null_count": 0,
+        "non_null_count": 30
+      }
+    },
+    {
+      "relationship": "products.product_id \u2192 subscriptions.product_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "product_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.product_id \u2192 subscriptions.product_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "product_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.product_id \u2192 subscriptions.product_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.76,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "6": 3,
+          "18": 3,
+          "5": 3,
+          "3": 2,
+          "9": 2
+        }
+      }
+    },
+    {
+      "relationship": "subscriptions.subscription_id \u2192 slas.subscription_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "subscriptions",
+        "column": "subscription_id"
+      }
+    },
+    {
+      "relationship": "subscriptions.subscription_id \u2192 slas.subscription_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "slas",
+        "column": "subscription_id"
+      }
+    },
+    {
+      "relationship": "subscriptions.subscription_id \u2192 slas.subscription_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "subscription_id",
+        "null_count": 0,
+        "non_null_count": 59
+      }
+    },
+    {
+      "relationship": "subscriptions.subscription_id \u2192 slas.subscription_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "subscription_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "subscriptions.subscription_id \u2192 slas.subscription_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "subscription_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "subscriptions.subscription_id \u2192 slas.subscription_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.97,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "1": 3,
+          "25": 3,
+          "21": 3,
+          "8": 3,
+          "19": 3
+        }
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incidents.reporter_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incidents.reporter_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "reporter_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incidents.reporter_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "reporter_id",
+        "null_count": 0,
+        "non_null_count": 25
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incidents.reporter_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "reporter_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incidents.reporter_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "user_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incidents.reporter_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.47,
+        "min": 1,
+        "max": 4,
+        "top5_parents_by_children": {
+          "45": 4,
+          "5": 3,
+          "48": 2,
+          "31": 2,
+          "29": 2
+        }
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incidents.assigned_to",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incidents.assigned_to",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "assigned_to"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incidents.assigned_to",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "assigned_to",
+        "null_count": 2,
+        "non_null_count": 23
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incidents.assigned_to",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "assigned_to",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incidents.assigned_to",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "user_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incidents.assigned_to",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.28,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "38": 3,
+          "29": 2,
+          "50": 2,
+          "27": 2,
+          "19": 1
+        }
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 incidents.client_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "clients",
+        "column": "client_id"
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 incidents.client_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "client_id"
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 incidents.client_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "client_id",
+        "null_count": 0,
+        "non_null_count": 25
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 incidents.client_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "client_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 incidents.client_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "client_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "clients.client_id \u2192 incidents.client_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.92,
+        "min": 1,
+        "max": 4,
+        "top5_parents_by_children": {
+          "4": 4,
+          "15": 3,
+          "7": 3,
+          "3": 3,
+          "9": 2
+        }
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 incidents.component_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "infrastructure_components",
+        "column": "component_id"
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 incidents.component_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "component_id"
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 incidents.component_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "component_id",
+        "null_count": 11,
+        "non_null_count": 14
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 incidents.component_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "component_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 incidents.component_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "component_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 incidents.component_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.08,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "4": 2,
+          "11": 1,
+          "2": 1,
+          "26": 1,
+          "6": 1
+        }
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 problem_tickets.reporter_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 problem_tickets.reporter_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "problem_tickets",
+        "column": "reporter_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 problem_tickets.reporter_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "reporter_id",
+        "null_count": 0,
+        "non_null_count": 15
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 problem_tickets.reporter_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "reporter_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 problem_tickets.reporter_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "user_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 problem_tickets.reporter_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.07,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "23": 2,
+          "1": 1,
+          "44": 1,
+          "7": 1,
+          "43": 1
+        }
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 problem_tickets.assigned_to",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 problem_tickets.assigned_to",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "problem_tickets",
+        "column": "assigned_to"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 problem_tickets.assigned_to",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "assigned_to",
+        "null_count": 4,
+        "non_null_count": 11
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 problem_tickets.assigned_to",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "assigned_to",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 problem_tickets.assigned_to",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "user_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 problem_tickets.assigned_to",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.1,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "16": 2,
+          "6": 1,
+          "22": 1,
+          "32": 1,
+          "25": 1
+        }
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 problem_tickets.incident_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 problem_tickets.incident_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "problem_tickets",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 problem_tickets.incident_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "null_count": 8,
+        "non_null_count": 7
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 problem_tickets.incident_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 problem_tickets.incident_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 problem_tickets.incident_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.17,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "16": 2,
+          "8": 1,
+          "19": 1,
+          "12": 1,
+          "21": 1
+        }
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 problem_tickets.component_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "infrastructure_components",
+        "column": "component_id"
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 problem_tickets.component_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "problem_tickets",
+        "column": "component_id"
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 problem_tickets.component_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "component_id",
+        "null_count": 5,
+        "non_null_count": 10
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 problem_tickets.component_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "component_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 problem_tickets.component_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "component_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 problem_tickets.component_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.11,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "13": 2,
+          "21": 1,
+          "27": 1,
+          "7": 1,
+          "18": 1
+        }
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 change_requests.requester_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 change_requests.requester_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "change_requests",
+        "column": "requester_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 change_requests.requester_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "requester_id",
+        "null_count": 0,
+        "non_null_count": 20
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 change_requests.requester_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "requester_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 change_requests.requester_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "user_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 change_requests.requester_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.25,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "24": 2,
+          "22": 2,
+          "48": 2,
+          "13": 2,
+          "9": 1
+        }
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 change_requests.approver_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 change_requests.approver_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "change_requests",
+        "column": "approver_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 change_requests.approver_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "approver_id",
+        "null_count": 7,
+        "non_null_count": 13
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 change_requests.approver_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "approver_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 change_requests.approver_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "user_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 change_requests.approver_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.18,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "32": 2,
+          "13": 2,
+          "47": 1,
+          "12": 1,
+          "33": 1
+        }
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 change_requests.incident_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 change_requests.incident_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "change_requests",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 change_requests.incident_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "null_count": 10,
+        "non_null_count": 10
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 change_requests.incident_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 change_requests.incident_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 change_requests.incident_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.0,
+        "min": 1,
+        "max": 1,
+        "top5_parents_by_children": {
+          "1": 1,
+          "8": 1,
+          "18": 1,
+          "6": 1,
+          "10": 1
+        }
+      }
+    },
+    {
+      "relationship": "problem_tickets.problem_id \u2192 change_requests.problem_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "problem_tickets",
+        "column": "problem_id"
+      }
+    },
+    {
+      "relationship": "problem_tickets.problem_id \u2192 change_requests.problem_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "change_requests",
+        "column": "problem_id"
+      }
+    },
+    {
+      "relationship": "problem_tickets.problem_id \u2192 change_requests.problem_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "problem_id",
+        "null_count": 10,
+        "non_null_count": 10
+      }
+    },
+    {
+      "relationship": "problem_tickets.problem_id \u2192 change_requests.problem_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "problem_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "problem_tickets.problem_id \u2192 change_requests.problem_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "problem_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "problem_tickets.problem_id \u2192 change_requests.problem_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.25,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "9": 2,
+          "10": 2,
+          "3": 1,
+          "2": 1,
+          "14": 1
+        }
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 work_orders.assigned_to",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 work_orders.assigned_to",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "work_orders",
+        "column": "assigned_to"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 work_orders.assigned_to",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "assigned_to",
+        "null_count": 0,
+        "non_null_count": 30
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 work_orders.assigned_to",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "assigned_to",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 work_orders.assigned_to",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "user_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 work_orders.assigned_to",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.36,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "16": 3,
+          "4": 2,
+          "45": 2,
+          "32": 2,
+          "24": 2
+        }
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 work_orders.incident_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 work_orders.incident_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "work_orders",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 work_orders.incident_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "null_count": 14,
+        "non_null_count": 16
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 work_orders.incident_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 work_orders.incident_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 work_orders.incident_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.14,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "12": 2,
+          "13": 2,
+          "17": 1,
+          "15": 1,
+          "16": 1
+        }
+      }
+    },
+    {
+      "relationship": "change_requests.change_id \u2192 work_orders.change_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "change_requests",
+        "column": "change_id"
+      }
+    },
+    {
+      "relationship": "change_requests.change_id \u2192 work_orders.change_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "work_orders",
+        "column": "change_id"
+      }
+    },
+    {
+      "relationship": "change_requests.change_id \u2192 work_orders.change_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "change_id",
+        "null_count": 10,
+        "non_null_count": 20
+      }
+    },
+    {
+      "relationship": "change_requests.change_id \u2192 work_orders.change_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "change_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "change_requests.change_id \u2192 work_orders.change_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "change_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "change_requests.change_id \u2192 work_orders.change_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.82,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "10": 3,
+          "17": 2,
+          "19": 2,
+          "1": 2,
+          "7": 2
+        }
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 work_orders.component_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "infrastructure_components",
+        "column": "component_id"
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 work_orders.component_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "work_orders",
+        "column": "component_id"
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 work_orders.component_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "component_id",
+        "null_count": 12,
+        "non_null_count": 18
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 work_orders.component_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "component_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 work_orders.component_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "component_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "infrastructure_components.component_id \u2192 work_orders.component_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.38,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "22": 3,
+          "21": 3,
+          "36": 2,
+          "31": 1,
+          "5": 1
+        }
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 incident_updates.incident_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 incident_updates.incident_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "incident_updates",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 incident_updates.incident_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "null_count": 0,
+        "non_null_count": 35
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 incident_updates.incident_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 incident_updates.incident_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 incident_updates.incident_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.75,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "11": 3,
+          "12": 3,
+          "9": 3,
+          "2": 2,
+          "4": 2
+        }
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incident_updates.updated_by",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incident_updates.updated_by",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "incident_updates",
+        "column": "updated_by"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incident_updates.updated_by",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "updated_by",
+        "null_count": 0,
+        "non_null_count": 35
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incident_updates.updated_by",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "updated_by",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incident_updates.updated_by",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "user_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incident_updates.updated_by",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.35,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "22": 2,
+          "16": 2,
+          "7": 2,
+          "11": 2,
+          "25": 2
+        }
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 escalations.incident_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 escalations.incident_id",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "escalations",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 escalations.escalated_to",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 escalations.escalated_to",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "escalations",
+        "column": "escalated_to"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 escalations.escalated_by",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 escalations.escalated_by",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "escalations",
+        "column": "escalated_by"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 communications.incident_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 communications.incident_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "communications",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 communications.incident_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "null_count": 0,
+        "non_null_count": 35
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 communications.incident_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 communications.incident_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "incident_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 communications.incident_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.67,
+        "min": 1,
+        "max": 4,
+        "top5_parents_by_children": {
+          "6": 4,
+          "22": 3,
+          "24": 3,
+          "19": 3,
+          "20": 2
+        }
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 communications.sender_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 communications.sender_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "communications",
+        "column": "sender_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 communications.sender_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "sender_id",
+        "null_count": 0,
+        "non_null_count": 35
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 communications.sender_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "sender_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 communications.sender_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "user_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 communications.sender_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.3,
+        "min": 1,
+        "max": 4,
+        "top5_parents_by_children": {
+          "39": 4,
+          "5": 2,
+          "46": 2,
+          "10": 2,
+          "15": 2
+        }
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 communications.recipient_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 communications.recipient_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "communications",
+        "column": "recipient_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 communications.recipient_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "recipient_id",
+        "null_count": 19,
+        "non_null_count": 16
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 communications.recipient_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "recipient_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 communications.recipient_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "user_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 communications.recipient_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.23,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "43": 2,
+          "17": 2,
+          "18": 2,
+          "5": 1,
+          "4": 1
+        }
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 workarounds.incident_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 workarounds.incident_id",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "workarounds",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "problem_tickets.problem_id \u2192 workarounds.problem_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "problem_tickets",
+        "column": "problem_id"
+      }
+    },
+    {
+      "relationship": "problem_tickets.problem_id \u2192 workarounds.problem_id",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "workarounds",
+        "column": "problem_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 workarounds.implementing_user",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 workarounds.implementing_user",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "workarounds",
+        "column": "implementing_user"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 root_cause_analyses.incident_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 root_cause_analyses.incident_id",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "root_cause_analyses",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "problem_tickets.problem_id \u2192 root_cause_analyses.problem_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "problem_tickets",
+        "column": "problem_id"
+      }
+    },
+    {
+      "relationship": "problem_tickets.problem_id \u2192 root_cause_analyses.problem_id",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "root_cause_analyses",
+        "column": "problem_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 root_cause_analyses.conducted_by",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 root_cause_analyses.conducted_by",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "root_cause_analyses",
+        "column": "conducted_by"
+      }
+    },
+    {
+      "relationship": "change_requests.change_id \u2192 rollback_requests.original_change_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "change_requests",
+        "column": "change_id"
+      }
+    },
+    {
+      "relationship": "change_requests.change_id \u2192 rollback_requests.original_change_id",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "rollback_requests",
+        "column": "original_change_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 rollback_requests.requesting_user",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 rollback_requests.requesting_user",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "rollback_requests",
+        "column": "requesting_user"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 rollback_requests.incident_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 rollback_requests.incident_id",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "rollback_requests",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 rollback_requests.approved_by",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 rollback_requests.approved_by",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "rollback_requests",
+        "column": "approved_by"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 performance_metrics.incident_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 performance_metrics.incident_id",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "performance_metrics",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 performance_metrics.calculated_by",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 performance_metrics.calculated_by",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "performance_metrics",
+        "column": "calculated_by"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 incident_reports.incident_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 incident_reports.incident_id",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "incident_reports",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incident_reports.generated_by",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 incident_reports.generated_by",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "incident_reports",
+        "column": "generated_by"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 knowledge_base_articles.incident_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 knowledge_base_articles.incident_id",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "knowledge_base_articles",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "problem_tickets.problem_id \u2192 knowledge_base_articles.problem_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "problem_tickets",
+        "column": "problem_id"
+      }
+    },
+    {
+      "relationship": "problem_tickets.problem_id \u2192 knowledge_base_articles.problem_id",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "knowledge_base_articles",
+        "column": "problem_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 knowledge_base_articles.created_by",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 knowledge_base_articles.created_by",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "knowledge_base_articles",
+        "column": "created_by"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 knowledge_base_articles.reviewed_by",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 knowledge_base_articles.reviewed_by",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "knowledge_base_articles",
+        "column": "reviewed_by"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 post_incident_reviews.incident_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "incidents",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "incidents.incident_id \u2192 post_incident_reviews.incident_id",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "post_incident_reviews",
+        "column": "incident_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 post_incident_reviews.facilitator_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "user_id"
+      }
+    },
+    {
+      "relationship": "users.user_id \u2192 post_incident_reviews.facilitator_id",
+      "check": "Child column exists",
+      "result": false,
+      "details": {
+        "table": "post_incident_reviews",
+        "column": "facilitator_id"
+      }
+    }
+  ],
+  "generic_relationships": [],
+  "generic_fk_summary": {
+    "total_checks": 0,
+    "passes": 0,
+    "fails": 0,
+    "info_metrics_count": 0
+  }
+}

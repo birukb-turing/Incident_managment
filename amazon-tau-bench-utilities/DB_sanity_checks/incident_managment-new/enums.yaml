@@ -1,0 +1,304 @@
+enums:
+  users:
+    role:
+      - incident_manager
+      - technical_support
+      - account_manager
+      - system_administrator
+      - executive
+      - vendor_contact
+      - client_contact
+    status:
+      - active
+      - inactive
+      - suspended
+
+  clients:
+    client_type:
+      - enterprise
+      - mid_market
+      - small_business
+      - startup
+    status:
+      - active
+      - inactive
+      - suspended
+
+  vendors:
+    vendor_type:
+      - software_provider
+      - hardware_provider
+      - cloud_service
+      - consulting
+      - support_services
+      - telecom
+      - security
+    status:
+      - active
+      - inactive
+      - suspended
+
+  products:
+    product_type:
+      - software_application
+      - cloud_service
+      - hardware
+      - platform
+      - infrastructure
+      - api_service
+    status:
+      - active
+      - deprecated
+      - discontinued
+
+  infrastructure_components:
+    component_type:
+      - server
+      - database
+      - network_device
+      - storage
+      - load_balancer
+      - firewall
+      - monitoring_tool
+    environment:
+      - production
+      - staging
+      - development
+      - testing
+    operational_status:
+      - operational
+      - degraded
+      - offline
+      - maintenance
+
+  subscriptions:
+    subscription_type:
+      - premium
+      - standard
+      - basic
+      - trial
+    service_level_tier:
+      - premium
+      - standard
+      - basic
+    status:
+      - active
+      - expired
+      - cancelled
+      - suspended
+
+  slas:
+    severity_level:
+      - P1
+      - P2
+      - P3
+      - P4
+
+  incidents:
+    category:
+      - service_outage
+      - performance_degradation
+      - security_incident
+      - data_issue
+      - user_access
+      - system_error
+    severity:
+      - P1
+      - P2
+      - P3
+      - P4
+    impact:
+      - critical
+      - high
+      - medium
+      - low
+    status:
+      - new
+      - in_progress
+      - escalated
+      - resolved
+      - closed
+
+  problem_tickets:
+    problem_type:
+      - hardware_failure
+      - software_bug
+      - configuration_error
+      - capacity_issue
+      - security_vulnerability
+      - network_issue
+    priority:
+      - critical
+      - high
+      - medium
+      - low
+    status:
+      - new
+      - investigating
+      - identified
+      - resolved
+      - closed
+
+  change_requests:
+    change_type:
+      - emergency
+      - standard
+      - normal
+      - routine_maintenance
+    risk_level:
+      - high
+      - medium
+      - low
+    status:
+      - requested
+      - approved
+      - scheduled
+      - implementing
+      - completed
+      - failed
+      - rolled_back
+
+  work_orders:
+    work_type:
+      - installation
+      - maintenance
+      - repair
+      - upgrade
+      - configuration
+      - inspection
+    priority:
+      - urgent
+      - high
+      - normal
+      - low
+    status:
+      - assigned
+      - in_progress
+      - completed
+      - cancelled
+
+  incident_updates:
+    update_type:
+      - status_change
+      - assignment_change
+      - severity_change
+      - general_update
+
+  escalations:
+    escalation_level:
+      - level_1
+      - level_2
+      - level_3
+      - management
+    status:
+      - pending
+      - acknowledged
+      - resolved
+
+  communications:
+    recipient_type:
+      - client
+      - vendor
+      - internal_team
+      - management
+      - all_users
+    communication_type:
+      - status_update
+      - escalation_notice
+      - resolution_notice
+      - general_info
+    delivery_method:
+      - email
+      - sms
+      - phone
+      - in_app
+      - dashboard
+    delivery_status:
+      - pending
+      - sent
+      - delivered
+      - failed
+
+  workarounds:
+    effectiveness:
+      - complete
+      - partial
+      - minimal
+    status:
+      - active
+      - superseded
+      - permanent_fix_applied
+
+  root_cause_analyses:
+    analysis_method:
+      - five_whys
+      - fishbone
+      - fault_tree
+      - timeline_analysis
+      - failure_mode_analysis
+    status:
+      - in_progress
+      - completed
+      - reviewed
+
+  rollback_requests:
+    rollback_scope:
+      - full
+      - partial
+      - specific_components
+    status:
+      - requested
+      - approved
+      - scheduled
+      - completed
+      - failed
+
+  performance_metrics:
+    metric_type:
+      - response_time
+      - resolution_time
+      - escalation_count
+      - customer_impact_duration
+    unit:
+      - minutes
+      - hours
+      - days
+      - count
+      - percentage
+
+  incident_reports:
+    report_type:
+      - status_report
+      - post_incident_report
+      - executive_summary
+      - client_communication
+    status:
+      - draft
+      - completed
+      - reviewed
+      - distributed
+
+  knowledge_base_articles:
+    content_type:
+      - troubleshooting_guide
+      - best_practices
+      - lessons_learned
+      - procedure
+      - faq
+    category:
+      - incident_management
+      - problem_resolution
+      - change_management
+      - monitoring
+      - security
+    status:
+      - draft
+      - published
+      - archived
+
+  post_incident_reviews:
+    status:
+      - scheduled
+      - completed
+      - action_items_pending
+      - closed

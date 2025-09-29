@@ -1,0 +1,194 @@
+interface_1:
+  set:
+    - create_change_request
+    - create_client
+    - create_client_subscription
+    - create_incident
+    - create_knowledge_base_article
+    - create_problem_ticket
+    - create_product
+    - create_work_order
+    - implement_workaround
+    - manage_incident_escalation
+    - manage_infrastructure_component
+    - manage_rollback_request
+    - manage_sla
+    - manage_user_permissions
+    - post_incident_review
+    - record_communication
+    - record_performance_metrics
+    - register_vendor
+    - resolve_incident
+    - update_client
+    - update_incident_status
+    - update_work_order
+    - create_user_account
+    - generate_incident_report
+    - root_cause_analysis
+  get:
+    - get_change_request
+    - get_client
+    - get_incident
+    - get_infrastructure_component
+    - get_problem_ticket
+    - get_product
+    - get_subscription
+    - get_user
+    - get_vendor
+    - get_work_order
+
+interface_2:
+  set:
+    - administer_incident_escalation
+    - administer_infrastructure_component
+    - administer_rollback_request
+    - administer_sla
+    - analyze_root_cause
+    - apply_workaround
+    - build_change_request
+    - build_client
+    - build_client_subscription
+    - build_incident
+    - build_knowledge_base_article
+    - build_problem_ticket
+    - build_product
+    - build_user_account
+    - build_work_order
+    - construct_incident_report
+    - enroll_vendor
+    - log_communication
+    - log_performance_metrics
+    - revise_client
+    - revise_incident_status
+    - revise_work_order
+    - schedule_post_incident_review
+    - settle_incident
+    - administer_user_permissions
+  get:
+    - fetch_change_request
+    - fetch_client
+    - fetch_incident
+    - fetch_infrastructure_component
+    - fetch_problem_ticket
+    - fetch_product
+    - fetch_subscription
+    - fetch_user
+    - fetch_vendor
+    - fetch_work_order
+
+interface_3:
+  set:
+    - add_change_request
+    - add_client
+    - add_client_subscription
+    - add_incident
+    - add_knowledge_base_article
+    - add_problem_ticket
+    - add_product
+    - add_user_account
+    - add_work_order
+    - capture_communication
+    - capture_performance_metrics
+    - certify_vendor
+    - close_incident
+    - deploy_workaround
+    - diagnose_root_cause
+    - handle_incident_escalation
+    - handle_infrastructure_component
+    - handle_rollback_request
+    - handle_sla
+    - handle_user_permissions
+    - modify_client
+    - modify_incident_status
+    - modify_work_order
+    - plan_post_incident_review
+    - produce_incident_report
+  get:
+    - retrieve_change_request
+    - retrieve_client
+    - retrieve_incident
+    - retrieve_infrastructure_component
+    - retrieve_problem_ticket
+    - retrieve_product
+    - retrieve_subscription
+    - retrieve_user
+    - retrieve_vendor
+    - retrieve_work_order
+
+interface_4:
+  set:
+    - accredit_vendor
+    - adjust_client
+    - adjust_incident_status
+    - adjust_work_order
+    - arrange_post_incident_review
+    - assess_root_cause
+    - compose_incident_report
+    - conclude_incident
+    - govern_incident_escalation
+    - govern_infrastructure_component
+    - govern_rollback_request
+    - govern_sla
+    - govern_user_permissions
+    - initiate_change_request
+    - initiate_client
+    - initiate_client_subscription
+    - initiate_incident
+    - initiate_knowledge_base_article
+    - initiate_problem_ticket
+    - initiate_product
+    - initiate_user_account
+    - initiate_work_order
+    - note_communication
+    - note_performance_metrics
+    - roll_out_workaround
+  get:
+    - query_change_request
+    - query_client
+    - query_incident
+    - query_infrastructure_component
+    - query_problem_ticket
+    - query_product
+    - query_subscription
+    - query_user
+    - query_vendor
+    - query_work_order
+
+interface_5:
+  set:
+    - onboard_vendor
+    - launch_client
+    - tweak_client
+    - launch_user_account
+    - supervise_user_permissions
+    - launch_product
+    - supervise_infrastructure_component
+    - launch_client_subscription
+    - supervise_sla
+    - launch_incident
+    - tweak_incident_status
+    - supervise_incident_escalation
+    - finalize_incident
+    - launch_problem_ticket
+    - chronicle_communication
+    - execute_workaround
+    - evaluate_root_cause
+    - launch_change_request
+    - supervise_rollback_request
+    - chronicle_performance_metrics
+    - form_incident_report
+    - launch_knowledge_base_article
+    - book_post_incident_review
+    - launch_work_order
+    - tweak_work_order
+  get:
+    - lookup_change_request
+    - lookup_client
+    - lookup_incident
+    - lookup_infrastructure_component
+    - lookup_problem_ticket
+    - lookup_product
+    - lookup_subscription
+    - lookup_user
+    - lookup_vendor
+    - lookup_work_order
