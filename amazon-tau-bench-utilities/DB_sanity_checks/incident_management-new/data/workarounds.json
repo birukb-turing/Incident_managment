@@ -1,1 +1,10 @@
-{}
+{
+  "1": {
+    "workaround_id": "1",
+    "incident_id": "2",
+    "problem_id": "1",
+    "implementing_user": "29",
+    "description": "Temporarily restart service pods",
+    "effectiveness": "partial"
+  }
+}

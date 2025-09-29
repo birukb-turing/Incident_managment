@@ -1,1 +1,11 @@
-{}
+{
+  "1": {
+    "metric_id": "1",
+    "incident_id": "2",
+    "calculated_by": "31",
+    "metric_type": "resolution_time",
+    "actual_value": 120.0,
+    "unit": "minutes",
+    "sla_met": true
+  }
+}

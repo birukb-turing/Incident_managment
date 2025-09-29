@@ -1,1 +1,10 @@
-{}
+{
+  "1": {
+    "escalation_id": "1",
+    "incident_id": "5",
+    "escalated_by": "8",
+    "escalated_to": "25",
+    "escalation_level": "level_2",
+    "escalation_timestamp": "2025-09-29T10:00:00"
+  }
+}
